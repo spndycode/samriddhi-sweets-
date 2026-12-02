@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samriddhi Sweets & Restaurant | Pure Desi Ghee Mithai & Authentic Indian Dining, Ranchi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        saffron: {
+                            50: '#FFFDF5',
+                            100: '#FEF6DC',
+                            200: '#FDE8AA',
+                            400: '#F59E0B',
+                            500: '#E07A16',
+                            600: '#C8620B',
+                        },
+                        maroon: {
+                            700: '#7D1928',
+                            800: '#64121F',
+                            900: '#4A0B15',
+                        },
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F9F3E8',
+                            200: '#F1E5D1',
+                        },
+                        terracotta: {
+                            500: '#C85A32',
+                            600: '#B04823',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle mandala background pattern */
+        .mandala-bg {
+            background-color: #FDFBF7;
+            background-image: radial-gradient(#E07A16 0.65px, transparent 0.65px), radial-gradient(#7D1928 0.65px, #FDFBF7 0.65px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+            background-opacity: 0.05;
+        }
+        .pattern-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e07a16' fill-opacity='0.07'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        /* Hide scrollbar for horizontal category pills on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-cream-50 text-stone-800 font-sans antialiased selection:bg-saffron-500 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-maroon-900 text-cream-100 text-xs sm:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        <span class="inline-flex items-center gap-2">
+            <i class="fa-solid fa-sparkles text-saffron-400"></i>
+            Welcome to Samriddhi Sweets & Restaurant, Harmu Road, Ranchi! Fresh Kaju Katli & Hot Jalebi Ready Daily.
+        </span>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo (Custom Vector SVG matching Samriddhi Tilak & Wordmark) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="bg-white px-3 py-1.5 rounded-2xl border border-cream-200 shadow-sm group-hover:shadow-md transition-all flex flex-col items-center">
+                        <svg class="h-11 w-auto" viewBox="0 0 260 118" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Samriddhi Logo">
+                            <!-- Golden-Saffron U-shaped Tilak -->
+                            <path d="M98 10 H121 V52 C121 57 125 60 130 60 C135 60 139 57 139 52 V10 H162 L158 58 C157 65 151 69 143 70 C136 71 132 74 130 78 C128 74 124 71 117 70 C109 69 103 65 102 58 L98 10 Z" fill="#F5A623"/>
+                            <!-- Crimson-Red Central Tilak Mark -->
+                            <path d="M130 4 C132.5 22 135 42 135 51 C135 54.5 132.8 57 130 57 C127.2 57 125 54.5 125 51 C125 42 127.5 22 130 4 Z" fill="#C8102E"/>
+                            <!-- Golden Saffron Dots above 'm' and 'i' -->
+                            <circle cx="130" cy="85" r="4.5" fill="#F5A623"/>
+                            <circle cx="232" cy="85" r="4.5" fill="#F5A623"/>
+                            <!-- Devanagari Shirorekha (Top Headline Bar) -->
+                            <rect x="16" y="92" width="228" height="3.5" rx="1.75" fill="#C8102E"/>
+                            <!-- Stylized Devanagari-inspired 'Samriddhi' Wordmark -->
+                            <text x="130" y="114" text-anchor="middle" fill="#C8102E" font-family="'Playfair Display', Georgia, serif" font-weight="800" font-size="31" letter-spacing="1.5">Samriddhi</text>
+                        </svg>
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="font-serif text-lg lg:text-xl font-bold text-maroon-900 tracking-tight block leading-tight">Samriddhi</span>
+                        <span class="text-[11px] uppercase tracking-widest text-saffron-600 font-bold block">Sweets & Restaurant</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-stone-700">
+                    <a href="#home" class="hover:text-maroon-700 transition-colors">Home</a>
+                    <a href="#menu-showcase" onclick="switchCategory('mithai')" class="hover:text-maroon-700 transition-colors">Signature Sweets (Mithai)</a>
+                    <a href="#menu-showcase" onclick="switchCategory('main')" class="hover:text-maroon-700 transition-colors">Restaurant Menu</a>
+                    <a href="#gift-boxes" class="hover:text-maroon-700 transition-colors">Festive Gift Boxes</a>
+                    <a href="#about" class="hover:text-maroon-700 transition-colors">About Us</a>
+                    <a href="#visit-us" class="hover:text-maroon-700 transition-colors">Order / Visit Us</a>
+                </nav>
+
+                <!-- Cart Trigger & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <button onclick="toggleCart(true)" class="relative inline-flex items-center gap-2.5 bg-maroon-800 hover:bg-maroon-900 text-white px-4 py-2.5 rounded-full text-sm font-semibold shadow-md hover:shadow-lg transition-all cursor-pointer">
+                        <i class="fa-solid fa-bag-shopping text-saffron-400"></i>
+                        <span class="hidden sm:inline">My Order</span>
+                        <span id="nav-cart-count" class="bg-saffron-500 text-white text-xs font-bold px-2 py-0.5 rounded-full">2</span>
+                    </button>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-maroon-900 hover:bg-cream-200 transition-colors" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-b border-cream-200 px-4 pt-2 pb-5 space-y-2 shadow-inner">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">Home</a>
+            <a href="#menu-showcase" onclick="switchCategory('mithai'); toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">Signature Sweets (Mithai)</a>
+            <a href="#menu-showcase" onclick="switchCategory('main'); toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">Restaurant Menu</a>
+            <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">Festive Gift Boxes</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">About Us</a>
+            <a href="#visit-us" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-stone-800 hover:bg-cream-200">Order / Visit Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden pattern-overlay pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-saffron-100 border border-saffron-200 text-maroon-800 text-xs sm:text-sm font-bold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-green-600 animate-pulse"></span>
+                        100% Pure Vegetarian • Harmu Road, Ranchi
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-maroon-900 leading-[1.15]">
+                        Samriddhi Sweets & Restaurant — <span class="text-saffron-600 italic">Pure Desi Ghee Mithai</span> & Royal Dining
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Located on Harmu Road, Ranchi — experience melt-in-your-mouth Kaju Katli crafted with pure cow ghee, royal North Indian thalis, and tangy street-style chaat made fresh every day.
+                    </p>
+
+                    <!-- Quick CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#menu-showcase" onclick="switchCategory('mithai')" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-maroon-800 to-maroon-900 hover:from-maroon-900 hover:to-black text-white font-bold text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-box-open text-saffron-400"></i>
+                            Order Fresh Mithai
+                        </a>
+                        <a href="#menu-showcase" onclick="switchCategory('main')" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white hover:bg-cream-100 text-maroon-900 border-2 border-maroon-800/20 font-bold text-base shadow-sm transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-utensils text-terracotta-500"></i>
+                            Explore Restaurant Menu
+                        </a>
+                    </div>
+
+                    <!-- Trust & Quality Highlights -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-cream-200">
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/80 p-3 rounded-2xl border border-cream-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-droplet text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm font-bold text-maroon-900">100% Pure Desi Ghee</p>
+                                <p class="text-xs text-stone-500">Zero palm oil or preservatives</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/80 p-3 rounded-2xl border border-cream-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-terracotta-500/15 text-terracotta-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-fire-burner text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm font-bold text-maroon-900">Freshly Prepared Daily</p>
+                                <p class="text-xs text-stone-500">Small-batch morning halwai craft</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-center lg:justify-start gap-3 bg-white/80 p-3 rounded-2xl border border-cream-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-maroon-800/10 text-maroon-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-bell-concierge text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm font-bold text-maroon-900">Dine-In & Takeaway</p>
+                                <p class="text-xs text-stone-500">Family dining & swift delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-maroon-900 aspect-[4/4] sm:aspect-[4/3] lg:aspect-[4/4]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80" 
+                            alt="Assorted Indian Mithai and Festive Thali" 
+                            onerror="this.src='https://placehold.co/800x800/4A0B15/FDE8AA?text=Pure+Desi+Ghee+Mithai+%26+Thali'"
+                            class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-maroon-900/90 via-maroon-900/20 to-transparent"></div>
+                        
+                        <!-- Floating Bestseller Badge -->
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-2xl shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-star text-saffron-500"></i>
+                            <span class="text-xs font-bold text-maroon-900">4.9 ★ (2,400+ Happy Guests)</span>
+                        </div>
+
+                        <!-- Bottom Caption Card -->
+                        <div class="absolute bottom-5 left-5 right-5 bg-cream-50/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-saffron-200 flex items-center justify-between gap-4">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta-600">Samriddhi Special</span>
+                                <h3 class="font-serif font-bold text-maroon-900 text-lg">Royal Maharaja Thali & Kaju Katli</h3>
+                                <p class="text-xs text-stone-600">Served piping hot with saffron lassi</p>
+                            </div>
+                            <button onclick="addItemToCart('royal-thali')" class="shrink-0 bg-saffron-500 hover:bg-saffron-600 text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow transition-colors cursor-pointer">
+                                + Add ₹380
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu & Sweets Showcase Section -->
+    <section id="menu-showcase" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600 bg-terracotta-500/10 px-3.5 py-1.5 rounded-full">Handcrafted Delicacies</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-maroon-900 mt-3">Signature Mithai & Kitchen Menu</h2>
+            <p class="text-stone-600 mt-3 text-sm sm:text-base">
+                Every sweet is slow-cooked in heavy brass kadhais using pure cow ghee, Kashmiri saffron, and hand-picked nuts.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs & Search -->
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 bg-white p-3 rounded-3xl shadow-sm border border-cream-200">
+            <!-- Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full md:w-auto pb-1 md:pb-0">
+                <button onclick="switchCategory('all')" id="tab-all" class="menu-tab px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all cursor-pointer bg-maroon-800 text-white shadow">
+                    All Specialties
+                </button>
+                <button onclick="switchCategory('mithai')" id="tab-mithai" class="menu-tab px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all cursor-pointer text-stone-700 hover:bg-cream-100">
+                    <i class="fa-solid fa-gem text-saffron-500 mr-1.5"></i>Signature Mithai
+                </button>
+                <button onclick="switchCategory('chaat')" id="tab-chaat" class="menu-tab px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all cursor-pointer text-stone-700 hover:bg-cream-100">
+                    <i class="fa-solid fa-pepper-hot text-terracotta-500 mr-1.5"></i>Savory Snacks & Chaat
+                </button>
+                <button onclick="switchCategory('main')" id="tab-main" class="menu-tab px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all cursor-pointer text-stone-700 hover:bg-cream-100">
+                    <i class="fa-solid fa-bowl-food text-maroon-700 mr-1.5"></i>Main Course & Thalis
+                </button>
+            </div>
+
+            <!-- Live Search Input -->
+            <div class="relative w-full md:w-64">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-sm"></i>
+                <input 
+                    type="text" 
+                    id="menu-search" 
+                    oninput="renderMenuGrid()" 
+                    placeholder="Search Kaju Katli, Thali..." 
+                    class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500 focus:ring-2 focus:ring-saffron-500/20"
+                >
+            </div>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+            <!-- Dynamically populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Festive & Wedding Gift Box Customizer / Showcase -->
+    <section id="gift-boxes" class="py-16 lg:py-24 bg-gradient-to-b from-maroon-900 via-maroon-800 to-maroon-900 text-cream-50 relative overflow-hidden">
+        <!-- Decorative Corner Glows -->
+        <div class="absolute -top-24 -left-24 w-72 h-72 bg-saffron-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-terracotta-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-saffron-300 bg-white/10 px-4 py-1.5 rounded-full border border-saffron-400/30">
+                    <i class="fa-solid fa-gift"></i> Weddings • Diwali • Corporate Gifting
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-4">Royal Festive & Wedding Gift Boxes</h2>
+                <p class="text-cream-200 mt-3 text-sm sm:text-base">
+                    Curate your bespoke assorted mithai box with gold-embossed packaging, personalized ribbon tags, and hand-selected pure ghee sweets.
+                </p>
+            </div>
+
+            <!-- Preset Gift Box Tiers -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-12">
+                <!-- Box 1: 500g Classic -->
+                <div class="bg-white/10 backdrop-blur-md border border-saffron-400/25 rounded-3xl p-6 flex flex-col justify-between hover:border-saffron-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-saffron-500/20 text-saffron-300 text-xs font-bold px-3 py-1 rounded-full">500g Assorted</span>
+                            <span class="text-xs text-cream-200">12–14 Pieces</span>
+                        </div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80" 
+                            alt="Shagun 500g Mithai Box"
+                            onerror="this.src='https://placehold.co/600x400/64121F/FDE8AA?text=Shagun+500g+Box'"
+                            class="w-full h-44 object-cover rounded-2xl mb-5 border border-white/10"
+                        >
+                        <h3 class="font-serif text-2xl font-bold text-white">Shagun Classic Box (500g)</h3>
+                        <p class="text-sm text-cream-200 mt-2 leading-relaxed">
+                            An elegant gold-foiled keepsake box filled with Kaju Katli, Motichoor Ladoo, Milk Cake, and Pista Roll.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-cream-200 block">Box Price</span>
+                            <span class="text-2xl font-bold text-saffron-400">₹650</span>
+                        </div>
+                        <button onclick="addItemToCart('box-500g')" class="bg-saffron-500 hover:bg-saffron-600 text-white px-5 py-3 rounded-2xl text-sm font-bold shadow-lg transition-all cursor-pointer">
+                            + Add Box
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Box 2: 1kg Grand Celebration (Popular) -->
+                <div class="bg-gradient-to-b from-saffron-500/20 to-white/10 backdrop-blur-md border-2 border-saffron-400 rounded-3xl p-6 flex flex-col justify-between relative shadow-2xl">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-saffron-500 text-maroon-900 text-xs font-extrabold uppercase tracking-wider px-4 py-1 rounded-full shadow">
+                        Most Gifted
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-1">
+                            <span class="bg-saffron-400 text-maroon-900 text-xs font-bold px-3 py-1 rounded-full">1 Kg Grand Box</span>
+                            <span class="text-xs text-cream-200">24–28 Pieces</span>
+                        </div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80" 
+                            alt="Utsav 1kg Celebration Box"
+                            onerror="this.src='https://placehold.co/600x400/7D1928/FDE8AA?text=Utsav+1kg+Royal+Box'"
+                            class="w-full h-44 object-cover rounded-2xl mb-5 border border-saffron-400/30"
+                        >
+                        <h3 class="font-serif text-2xl font-bold text-white">Utsav Celebration Box (1kg)</h3>
+                        <p class="text-sm text-cream-200 mt-2 leading-relaxed">
+                            Our signature 6-variety heritage hamper featuring Kesari Peda, Kaju Katli, Badam Barfi, Ghee Mysur Pak & Besan Ladoo.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-cream-200 block">Box Price</span>
+                            <span class="text-2xl font-bold text-saffron-400">₹1,250</span>
+                        </div>
+                        <button onclick="addItemToCart('box-1kg')" class="bg-saffron-500 hover:bg-saffron-600 text-white px-5 py-3 rounded-2xl text-sm font-bold shadow-lg transition-all cursor-pointer">
+                            + Add Box
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Box 3: Royal Dry Fruit & Saffron Hamper -->
+                <div class="bg-white/10 backdrop-blur-md border border-saffron-400/25 rounded-3xl p-6 flex flex-col justify-between hover:border-saffron-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-terracotta-500/30 text-saffron-200 text-xs font-bold px-3 py-1 rounded-full">Luxury Hamper</span>
+                            <span class="text-xs text-cream-200">Dry Fruits + Mithai</span>
+                        </div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" 
+                            alt="Royal Dry Fruit & Mithai Box"
+                            onerror="this.src='https://placehold.co/600x400/4A0B15/FDE8AA?text=Royal+Dry+Fruit+Hamper'"
+                            class="w-full h-44 object-cover rounded-2xl mb-5 border border-white/10"
+                        >
+                        <h3 class="font-serif text-2xl font-bold text-white">Royal Dry Fruit & Mithai Trunk</h3>
+                        <p class="text-sm text-cream-200 mt-2 leading-relaxed">
+                            Velvet-lined wedding & corporate trunk with Roasted Iranian Pistachios, Mamra Almonds, Anjeer Roll & Kaju Pista Barfi.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-cream-200 block">Box Price</span>
+                            <span class="text-2xl font-bold text-saffron-400">₹1,850</span>
+                        </div>
+                        <button onclick="addItemToCart('box-royal')" class="bg-saffron-500 hover:bg-saffron-600 text-white px-5 py-3 rounded-2xl text-sm font-bold shadow-lg transition-all cursor-pointer">
+                            + Add Box
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Custom Assorted Box Builder -->
+            <div class="bg-cream-50 text-stone-800 rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl border border-saffron-200">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-cream-200 pb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Build Your Own Box</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">Custom Assorted Mithai Box Builder</h3>
+                        <p class="text-sm text-stone-600 mt-1">Select any 4 of your favorite pure ghee sweets to create a customized 1kg gift box.</p>
+                    </div>
+                    <div class="flex items-center gap-3 bg-saffron-50 px-4 py-3 rounded-2xl border border-saffron-200">
+                        <span class="text-sm font-semibold text-maroon-900">Selected:</span>
+                        <span id="custom-box-counter" class="text-lg font-extrabold text-terracotta-600">2 / 4</span>
+                        <span class="text-xs text-stone-500">varieties</span>
+                    </div>
+                </div>
+
+                <!-- Checkboxes for Custom Mithai Varieties -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 my-6" id="custom-box-options">
+                    <!-- Populated via JS -->
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-cream-200">
+                    <div class="w-full sm:w-auto flex-1">
+                        <label for="gift-note" class="block text-xs font-bold text-stone-600 uppercase mb-1">Optional Gift Tag Message</label>
+                        <input type="text" id="gift-note" placeholder="e.g., Warm Festive Wishes from Sharma Family" class="w-full px-4 py-2.5 rounded-xl bg-white border border-cream-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                    <button onclick="addCustomBoxToCart()" class="w-full sm:w-auto bg-maroon-800 hover:bg-maroon-900 text-white font-bold px-7 py-3.5 rounded-2xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-wand-magic-sparkles text-saffron-400"></i>
+                        Add Custom 1kg Box — ₹1,199
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us / Heritage Story Section -->
+    <section id="about" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5">
+                <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
+                    <img 
+                        src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80" 
+                        alt="Authentic Indian Spices and Copper Kitchen"
+                        onerror="this.src='https://placehold.co/700x750/C85A32/FDFBF7?text=40+Years+of+Culinary+Heritage'"
+                        class="w-full h-[380px] sm:h-[440px] object-cover"
+                    >
+                    <div class="absolute bottom-4 left-4 bg-maroon-900/95 text-white px-5 py-3 rounded-2xl shadow-lg">
+                        <p class="font-serif text-2xl font-bold text-saffron-400">40+ Years</p>
+                        <p class="text-xs text-cream-200">Of Pure Halwai & Culinary Mastery</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-5">
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600 bg-terracotta-500/10 px-3.5 py-1.5 rounded-full">Our Heritage</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900 leading-tight">
+                    Ranchi's Trusted Destination for Pure Desi Ghee Mithai & Family Dining
+                </h2>
+                <p class="text-stone-600 leading-relaxed">
+                    At <strong>Samriddhi Sweets & Restaurant</strong>, every delicacy begins with a simple promise: never compromise on purity. Every morning, fresh farm milk is simmered into rich khoya, paired with pure cow desi ghee, Kashmiri saffron, and whole stone-ground spices.
+                </p>
+                <p class="text-stone-600 leading-relaxed">
+                    Located at Shri Goyal Tower on Harmu Road, Ranchi, our warm family restaurant welcomes guests for comforting North Indian thalis, crisp live-counter chaats, and South Indian classics—while our mithai boutique sweetens weddings, festivals, and everyday celebrations.
+                </p>
+
+                <div class="grid grid-cols-3 gap-4 pt-4">
+                    <div class="bg-white p-4 rounded-2xl border border-cream-200 text-center shadow-sm">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-maroon-800">100%</p>
+                        <p class="text-xs text-stone-500 font-medium mt-1">Pure Cow Desi Ghee</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-cream-200 text-center shadow-sm">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-saffron-600">45+</p>
+                        <p class="text-xs text-stone-500 font-medium mt-1">Daily Mithai Varieties</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-cream-200 text-center shadow-sm">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-terracotta-600">5-Star</p>
+                        <p class="text-xs text-stone-500 font-medium mt-1">FSSAI Hygiene Rated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation & Bulk Mithai Inquiry Section -->
+    <section id="visit-us" class="py-16 lg:py-24 bg-cream-100 border-t border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Left Column: Store Info & Map Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Plan Your Visit</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900 mt-2">Dine With Us or Book Bulk Orders</h2>
+                        <p class="text-stone-600 mt-2 text-sm sm:text-base">
+                            Reserve a cozy family table for lunch or dinner, or request custom wedding & corporate mithai hampers.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-maroon-800/10 text-maroon-800 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-maroon-900 text-sm">Samriddhi Sweets & Restaurant</h4>
+                                <p class="text-sm text-stone-600 mt-0.5">Ground Floor, Shri Goyal Tower, Beside Dulari Sons Fuels, Harmu Road, Ranchi-834002</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Samriddhi+Sweets+%26+Restaurant%2C+Harmu+Road%2C+Ranchi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-terracotta-600 hover:text-maroon-800 mt-2 transition-colors">
+                                    <i class="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-saffron-500/15 text-saffron-600 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-maroon-900 text-sm">Opening Hours</h4>
+                                <p class="text-sm text-stone-600 mt-0.5">Sweet Shop: 7:30 AM – 10:30 PM (Daily)</p>
+                                <p class="text-sm text-stone-600">Restaurant Dining: 11:00 AM – 11:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-terracotta-500/15 text-terracotta-600 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-maroon-900 text-sm">Direct Helpline, Orders & Catering</h4>
+                                <p class="text-sm text-stone-600 mt-0.5">
+                                    <a href="tel:+919430797575" class="font-bold text-maroon-800 hover:text-saffron-600 transition-colors">+91-9430797575</a>
+                                </p>
+                                <p class="text-xs text-stone-500 mt-0.5">Available on Call & WhatsApp for Bulk & Home Orders</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Tabbed Reservation & Bulk Order Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-lg border border-cream-200">
+                    <!-- Form Mode Switcher -->
+                    <div class="flex p-1.5 bg-cream-100 rounded-2xl mb-6">
+                        <button type="button" onclick="switchInquiryMode('table')" id="btn-mode-table" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-maroon-800 text-white shadow cursor-pointer">
+                            <i class="fa-solid fa-chair mr-1.5"></i> Reserve a Table
+                        </button>
+                        <button type="button" onclick="switchInquiryMode('bulk')" id="btn-mode-bulk" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-stone-700 hover:text-maroon-900 cursor-pointer">
+                            <i class="fa-solid fa-boxes-stacked mr-1.5"></i> Bulk Mithai / Event Inquiry
+                        </button>
+                    </div>
+
+                    <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Full Name *</label>
+                                <input type="text" id="inq-name" required placeholder="e.g., Aarav Sharma" class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="inq-phone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Date *</label>
+                                <input type="date" id="inq-date" required class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500">
+                            </div>
+                            <div id="field-time-wrapper">
+                                <label class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Preferred Time *</label>
+                                <select id="inq-time" class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500">
+                                    <option>1:00 PM (Lunch)</option>
+                                    <option>2:15 PM (Lunch)</option>
+                                    <option>7:30 PM (Dinner)</option>
+                                    <option selected>8:30 PM (Dinner)</option>
+                                    <option>9:30 PM (Dinner)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label id="label-guests-qty" class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Number of Guests *</label>
+                                <input type="text" id="inq-guests" required value="4 Guests" placeholder="e.g., 4 Guests" class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-stone-700 uppercase mb-1.5">Special Requests / Box Preferences</label>
+                            <textarea id="inq-notes" rows="3" placeholder="Any dietary preferences, high-chair request, or custom wedding mithai box details..." class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:border-saffron-500"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-saffron-500 to-terracotta-600 hover:from-saffron-600 hover:to-terracotta-600 text-white font-bold text-base shadow-lg hover:shadow-xl transition-all cursor-pointer">
+                            Confirm Request Instantly
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation Feedback Banner (Hidden initially) -->
+                    <div id="inquiry-confirmation" class="hidden mt-4 p-5 rounded-2xl bg-green-50 border border-green-200 text-green-900">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-base" id="conf-title">Table Reservation Confirmed!</h4>
+                                <p class="text-sm text-green-800 mt-1" id="conf-message"></p>
+                                <button type="button" onclick="resetInquiryForm()" class="mt-3 text-xs font-bold underline text-green-900 hover:text-green-700 cursor-pointer">
+                                    Make Another Booking
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-maroon-900 text-cream-200 pt-14 pb-8 border-t border-maroon-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+                <!-- Brand Col -->
+                <div class="space-y-3">
+                    <div class="inline-flex items-center gap-3 bg-white px-3.5 py-2 rounded-2xl shadow">
+                        <svg class="h-11 w-auto" viewBox="0 0 260 118" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Samriddhi Logo">
+                            <path d="M98 10 H121 V52 C121 57 125 60 130 60 C135 60 139 57 139 52 V10 H162 L158 58 C157 65 151 69 143 70 C136 71 132 74 130 78 C128 74 124 71 117 70 C109 69 103 65 102 58 L98 10 Z" fill="#F5A623"/>
+                            <path d="M130 4 C132.5 22 135 42 135 51 C135 54.5 132.8 57 130 57 C127.2 57 125 54.5 125 51 C125 42 127.5 22 130 4 Z" fill="#C8102E"/>
+                            <circle cx="130" cy="85" r="4.5" fill="#F5A623"/>
+                            <circle cx="232" cy="85" r="4.5" fill="#F5A623"/>
+                            <rect x="16" y="92" width="228" height="3.5" rx="1.75" fill="#C8102E"/>
+                            <text x="130" y="114" text-anchor="middle" fill="#C8102E" font-family="'Playfair Display', Georgia, serif" font-weight="800" font-size="31" letter-spacing="1.5">Samriddhi</text>
+                        </svg>
+                    </div>
+                    <h4 class="font-serif text-xl font-bold text-white pt-1">Samriddhi Sweets & Restaurant</h4>
+                    <p class="text-sm text-cream-200/80 leading-relaxed">
+                        Celebrating India's timeless culinary heritage in Ranchi with pure cow desi ghee sweets, royal thalis, and warm hospitality.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#home" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-saffron-500 hover:text-maroon-900 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#home" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-saffron-500 hover:text-maroon-900 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/919430797575" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-saffron-500 hover:text-maroon-900 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#menu-showcase" onclick="switchCategory('mithai')" class="hover:text-saffron-400 transition-colors">Signature Desi Ghee Mithai</a></li>
+                        <li><a href="#menu-showcase" onclick="switchCategory('chaat')" class="hover:text-saffron-400 transition-colors">Live Chaat & Savory Snacks</a></li>
+                        <li><a href="#menu-showcase" onclick="switchCategory('main')" class="hover:text-saffron-400 transition-colors">Royal Thalis & Main Course</a></li>
+                        <li><a href="#gift-boxes" class="hover:text-saffron-400 transition-colors">Wedding & Corporate Gift Boxes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Store Hours & Address -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Visit Our Kitchen</h4>
+                    <ul class="space-y-2.5 text-sm text-cream-200/90">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-saffron-400 mt-1"></i>
+                            <span>Ground Floor, Shri Goyal Tower, Beside Dulari Sons Fuels, Harmu Road, Ranchi-834002</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-saffron-400"></i>
+                            <span>Mon–Sun: 7:30 AM – 11:00 PM</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-saffron-400"></i>
+                            <a href="tel:+919430797575" class="hover:text-saffron-400 transition-colors">+91-9430797575</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Hygiene & Quality Badges -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Purity & Hygiene Promise</h4>
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-shield-halved text-saffron-400 text-lg"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">FSSAI Certified Kitchen</p>
+                                <p class="text-[11px] text-cream-200/70">Lic. No. 11124001000842</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-leaf text-green-400 text-lg"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">100% Pure Vegetarian</p>
+                                <p class="text-[11px] text-cream-200/70">Dedicated Satvik Preparation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/70 gap-3">
+                <p>© 2026 Samriddhi Sweets & Restaurant, Ranchi. All rights reserved.</p>
+                <p>Crafted with Pure Desi Ghee & Love.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Order Cart Drawer -->
+    <div id="cart-drawer-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:w-[440px] bg-cream-50 z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="p-5 bg-maroon-900 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-bag-shopping text-saffron-400 text-lg"></i>
+                <h3 class="font-serif text-xl font-bold">Your Order Basket</h3>
+            </div>
+            <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors cursor-pointer" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Order Mode Selector (Dine-In / Takeaway / Local Delivery) -->
+        <div class="p-4 bg-cream-100 border-b border-cream-200">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-2">Select Order Type</label>
+            <div class="grid grid-cols-3 gap-2">
+                <button onclick="setOrderType('Dine-In')" id="type-Dine-In" class="order-type-btn py-2 px-2 rounded-xl text-xs font-bold border transition-all cursor-pointer bg-white text-stone-700 border-cream-200">
+                    <i class="fa-solid fa-utensils block mb-1 text-terracotta-500"></i>Dine-In
+                </button>
+                <button onclick="setOrderType('Takeaway')" id="type-Takeaway" class="order-type-btn py-2 px-2 rounded-xl text-xs font-bold border transition-all cursor-pointer bg-maroon-800 text-white border-maroon-800 shadow-sm">
+                    <i class="fa-solid fa-bag-shopping block mb-1 text-saffron-400"></i>Takeaway
+                </button>
+                <button onclick="setOrderType('Local Delivery')" id="type-Local Delivery" class="order-type-btn py-2 px-2 rounded-xl text-xs font-bold border transition-all cursor-pointer bg-white text-stone-700 border-cream-200">
+                    <i class="fa-solid fa-motorcycle block mb-1 text-terracotta-500"></i>Delivery
+                </button>
+            </div>
+            <div id="table-number-box" class="hidden mt-3">
+                <input type="text" id="dine-in-table" placeholder="Enter Table No. (e.g., Table 07)" class="w-full px-3 py-2 rounded-xl bg-white border border-cream-200 text-xs focus:outline-none focus:border-maroon-700">
+            </div>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-4 space-y-3">
+            <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Bill Summary & Checkout Actions -->
+        <div class="p-5 bg-white border-t border-cream-200 space-y-4">
+            <div class="space-y-1.5 text-sm">
+                <div class="flex justify-between text-stone-600">
+                    <span>Item Subtotal</span>
+                    <span id="cart-subtotal" class="font-semibold">₹0</span>
+                </div>
+                <div class="flex justify-between text-stone-600">
+                    <span>GST (5% Restaurant & Mithai)</span>
+                    <span id="cart-tax" class="font-semibold">₹0</span>
+                </div>
+                <div class="flex justify-between text-stone-600" id="delivery-fee-row">
+                    <span>Packaging / Delivery</span>
+                    <span id="cart-delivery" class="font-semibold text-green-700">FREE</span>
+                </div>
+                <div class="flex justify-between text-base font-extrabold text-maroon-900 pt-2 border-t border-cream-200">
+                    <span>Grand Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+            </div>
+
+            <!-- Simulated Order Success Box -->
+            <div id="order-success-banner" class="hidden p-3.5 rounded-2xl bg-green-50 border border-green-300 text-green-900 text-xs">
+                <p class="font-bold flex items-center gap-1.5 text-sm">
+                    <i class="fa-solid fa-circle-check text-green-600"></i> Order Placed Successfully!
+                </p>
+                <p class="mt-1" id="order-success-text">Your kitchen token #KR-408 has been generated.</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="grid grid-cols-1 gap-2.5">
+                <button onclick="placeSimulatedOrder()" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-maroon-800 to-maroon-900 hover:from-maroon-900 hover:to-black text-white font-bold text-sm shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-check-circle text-saffron-400"></i>
+                    Place Order Now
+                </button>
+                <div class="grid grid-cols-2 gap-2">
+                    <button onclick="sendOrderViaWhatsApp()" class="py-2.5 px-3 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Send via WhatsApp
+                    </button>
+                    <button onclick="copyOrderSummary()" class="py-2.5 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-maroon-900 font-bold text-xs flex items-center justify-center gap-1.5 border border-cream-200 transition-colors cursor-pointer">
+                        <i class="fa-regular fa-copy"></i> Copy Summary
+                    </button>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Floating Toast Notification -->
+    <div id="toast-notification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-maroon-900 text-white px-5 py-3 rounded-full shadow-2xl border border-saffron-400/40 text-xs sm:text-sm font-semibold flex items-center gap-2.5 opacity-0 pointer-events-none transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-saffron-400"></i>
+        <span id="toast-text">Added to your order!</span>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Complete Menu & Gift Box Catalog
+        const catalogItems = [
+            // Signature Mithai
+            {
+                id: 'kaju-katli',
+                name: 'Kaju Katli (500g)',
+                category: 'mithai',
+                price: 540,
+                weight: '500g Box',
+                badge: 'Bestseller',
+                desc: 'Silky diamond-cut cashew fudge crafted from premium Goan W180 cashews and topped with edible silver varq.',
+                image: 'https://images.unsplash.com/photo-1605197161470-5d2a9af0ac7e?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'motichoor-ladoo',
+                name: 'Desi Ghee Motichoor Ladoo (500g)',
+                category: 'mithai',
+                price: 380,
+                weight: '500g Box',
+                badge: 'Pure A2 Ghee',
+                desc: 'Tiny golden gram-flour pearls fried in pure cow ghee, infused with Kashmiri saffron, cardamom, and melon seeds.',
+                image: 'https://images.unsplash.com/photo-1605197181726-e3bd5c6c0770?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'gulab-jamun',
+                name: 'Hot Khoya Gulab Jamun (6 Pcs)',
+                category: 'mithai',
+                price: 210,
+                weight: '6 Pieces',
+                badge: 'Served Warm',
+                desc: 'Melt-in-mouth khoya dumplings stuffed with pistachio slivers, soaked in fragrant rose & saffron sugar syrup.',
+                image: 'https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'rasmalai',
+                name: 'Kesari Angoori Rasmalai (4 Pcs)',
+                category: 'mithai',
+                price: 240,
+                weight: '4 Pieces',
+                badge: 'Chilled Favorite',
+                desc: 'Pillowy cottage cheese patties soaked in thickened saffron-almond rabri milk, garnished with Iranian pistachios.',
+                image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'mysur-pak',
+                name: 'Royal Ghee Mysur Pak (500g)',
+                category: 'mithai',
+                price: 440,
+                weight: '500g Box',
+                badge: 'Heritage Recipe',
+                desc: 'Rich, porous South Indian delicacy roasted slowly in generous pure cow ghee until golden and aromatic.',
+                image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'milk-cake',
+                name: 'Alwar Kalakand Milk Cake (500g)',
+                category: 'mithai',
+                price: 420,
+                weight: '500g Box',
+                badge: 'Fresh Batch',
+                desc: 'Granular caramelized milk fudge slow-cooked for 6 hours in brass kadhais with a hint of green cardamom.',
+                image: 'https://images.unsplash.com/photo-1610508500445-a4592435e27e?auto=format&fit=crop&w=600&q=80'
+            },
+
+            // Savory Snacks & Chaat
+            {
+                id: 'samosa-platter',
+                name: 'Punjabi Samosa Platter (4 Pcs)',
+                category: 'chaat',
+                price: 140,
+                weight: '4 Pieces',
+                badge: 'Crispy & Hot',
+                desc: 'Flaky golden pastry stuffed with spiced potatoes, green peas & cashews, served with tamarind & mint chutneys.',
+                image: 'https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'pani-puri',
+                name: 'Banarasi Suji & Atta Pani Puri (10 Pcs)',
+                category: 'chaat',
+                price: 110,
+                weight: '10 Puris',
+                badge: 'Street Classic',
+                desc: 'Crisp hollow puris served with chilled tangy mint-coriander jaljeera, sweet date chutney, and spiced ragda.',
+                image: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'aloo-tikki',
+                name: 'Dilli Wali Aloo Tikki Chaat',
+                category: 'chaat',
+                price: 150,
+                weight: '2 Tikkis',
+                badge: 'Chef Special',
+                desc: 'Ghee-roasted crisp potato patties topped with whipped yogurt, roasted cumin, pomegranate pearls & fine sev.',
+                image: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'kachori-sabzi',
+                name: 'Khasta Dal Kachori & Aloo Sabzi',
+                category: 'chaat',
+                price: 130,
+                weight: '2 Kachoris',
+                badge: 'Morning Favorite',
+                desc: 'Flaky spiced lentil-stuffed kachoris paired with aromatic heirloom tomato-potato curry and pickled chilies.',
+                image: 'https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'dhokla',
+                name: 'Khaman Nylon Dhokla (300g)',
+                category: 'chaat',
+                price: 145,
+                weight: '8 Pieces',
+                badge: 'Light & Steamed',
+                desc: 'Spongy, steamed gram-flour squares tempered with mustard seeds, curry leaves, green chilies & fresh coconut.',
+                image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80'
+            },
+
+            // Main Course & Thalis
+            {
+                id: 'royal-thali',
+                name: 'Royal Maharaja Deluxe Thali',
+                category: 'main',
+                price: 380,
+                weight: 'Full Platter',
+                badge: 'Signature Feast',
+                desc: 'Paneer Butter Masala, Dal Makhani, Seasonal Veg, Jeera Pulao, 2 Butter Naans, Raita, Papad & Gulab Jamun.',
+                image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'paneer-butter',
+                name: 'Paneer Butter Masala',
+                category: 'main',
+                price: 290,
+                weight: 'Serves 2',
+                badge: 'Most Ordered',
+                desc: 'Velvety tomato-cashew gravy simmered with fresh cottage cheese cubes, Kashmiri chili, kasuri methi & white butter.',
+                image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'dal-makhani',
+                name: '24-Hour Slow-Cooked Dal Makhani',
+                category: 'main',
+                price: 260,
+                weight: 'Serves 2',
+                badge: 'House Specialty',
+                desc: 'Whole black urad lentils simmered overnight over charcoal embers with ginger, tomato puree, and fresh cream.',
+                image: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'chole-bhature',
+                name: 'Amritsari Pindi Chole Bhature',
+                category: 'main',
+                price: 195,
+                weight: '2 Bhature',
+                badge: 'All-Day Hit',
+                desc: 'Fluffy golden-fried bhature served with dark spiced chickpeas, tangy mango pickle, mint chutney & masala onions.',
+                image: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'masala-dosa',
+                name: 'Ghee Roast Mysore Masala Dosa',
+                category: 'main',
+                price: 185,
+                weight: '1 Large Dosa',
+                badge: 'Crispy Roast',
+                desc: 'Crisp fermented rice-lentil crepe brushed with pure cow ghee, stuffed with spiced potato masala, sambar & 3 chutneys.',
+                image: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80'
+            },
+
+            // Gift Boxes (for seamless cart integration)
+            {
+                id: 'box-500g',
+                name: 'Shagun Classic Gift Box (500g)',
+                category: 'gift',
+                price: 650,
+                weight: '500g Assorted',
+                badge: 'Gift Box',
+                desc: 'Gold-foiled keepsake box with Kaju Katli, Motichoor Ladoo, Milk Cake & Pista Roll.',
+                image: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'box-1kg',
+                name: 'Utsav Celebration Gift Box (1kg)',
+                category: 'gift',
+                price: 1250,
+                weight: '1kg Assorted',
+                badge: 'Gift Box',
+                desc: '6-variety heritage hamper with Kesari Peda, Kaju Katli, Badam Barfi, Ghee Mysur Pak & Besan Ladoo.',
+                image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 'box-royal',
+                name: 'Royal Dry Fruit & Mithai Trunk',
+                category: 'gift',
+                price: 1850,
+                weight: 'Luxury Hamper',
+                badge: 'Luxury Trunk',
+                desc: 'Velvet-lined wedding & corporate trunk with Roasted Pistachios, Mamra Almonds, Anjeer Roll & Kaju Barfi.',
+                image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80'
+            }
+        ];
+
+        // Custom Gift Box Mithai Varieties
+        const customBoxVarieties = [
+            'Kaju Katli',
+            'Motichoor Ladoo',
+            'Ghee Mysur Pak',
+            'Alwar Milk Cake',
+            'Kesari Peda',
+            'Anjeer Dry Fruit Roll'
+        ];
+
+        // Application State
+        let activeCategory = 'all';
+        let orderType = 'Takeaway';
+        let selectedCustomVarieties = ['Kaju Katli', 'Motichoor Ladoo'];
+        
+        // Pre-populated sample cart so user sees how interactive cart works immediately
+        let cart = [
+            { id: 'kaju-katli', name: 'Kaju Katli (500g)', price: 540, qty: 1 },
+            { id: 'samosa-platter', name: 'Punjabi Samosa Platter (4 Pcs)', price: 140, qty: 1 }
+        ];
+
+        // Initialize Page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set default date in reservation form to today
+            const today = new Date().toISOString().split('T')[0];
+            const dateInput = document.getElementById('inq-date');
+            if (dateInput) {
+                dateInput.value = today;
+                dateInput.min = today;
+            }
+
+            renderMenuGrid();
+            renderCustomBoxOptions();
+            updateCartUI();
+        });
+
+        // Switch Category Tab
+        function switchCategory(category) {
+            activeCategory = category;
+
+            // Update active tab styling
+            document.querySelectorAll('.menu-tab').forEach(btn => {
+                btn.classList.remove('bg-maroon-800', 'text-white', 'shadow');
+                btn.classList.add('text-stone-700', 'hover:bg-cream-100');
+            });
+
+            const activeBtn = document.getElementById(`tab-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-stone-700', 'hover:bg-cream-100');
+                activeBtn.classList.add('bg-maroon-800', 'text-white', 'shadow');
+            }
+
+            renderMenuGrid();
+        }
+
+        // Render Filtered Menu Items
+        function renderMenuGrid() {
+            const grid = document.getElementById('menu-grid');
+            const searchQuery = document.getElementById('menu-search').value.trim().toLowerCase();
+
+            // Exclude standalone gift boxes from main menu grid unless searched
+            const filtered = catalogItems.filter(item => {
+                if (item.category === 'gift' && !searchQuery) return false;
+                const matchesCat = activeCategory === 'all' || item.category === activeCategory;
+                const matchesSearch = item.name.toLowerCase().includes(searchQuery) || item.desc.toLowerCase().includes(searchQuery);
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 bg-white rounded-3xl border border-cream-200">
+                        <i class="fa-solid fa-bowl-rice text-3xl text-saffron-500 mb-3"></i>
+                        <h3 class="font-serif text-xl font-bold text-maroon-900">No dishes matched "${searchQuery}"</h3>
+                        <p class="text-sm text-stone-500 mt-1">Try searching for Kaju Katli, Thali, Samosa, or Paneer.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-3xl border border-cream-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 overflow-hidden bg-cream-100">
+                            <img 
+                                src="${item.image}" 
+                                alt="${item.name}"
+                                onerror="this.src='https://placehold.co/600x400/F9F3E8/7D1928?text=${encodeURIComponent(item.name)}'"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <!-- Pure Veg Indicator Badge -->
+                            <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-xs px-2.5 py-1 rounded-lg shadow-sm flex items-center gap-1.5 border border-green-600/30">
+                                <span class="w-3.5 h-3.5 border-2 border-green-600 flex items-center justify-center rounded-xs">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-green-600"></span>
+                                </span>
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider text-green-700">Pure Veg</span>
+                            </div>
+
+                            <!-- Highlight Tag -->
+                            <span class="absolute top-3 right-3 bg-maroon-900/90 text-saffron-300 text-[11px] font-bold px-3 py-1 rounded-full shadow">
+                                ${item.badge}
+                            </span>
+                        </div>
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="font-serif text-xl font-bold text-maroon-900 leading-snug">${item.name}</h3>
+                            </div>
+                            <span class="inline-block text-xs font-semibold text-terracotta-600 mt-1">${item.weight}</span>
+                            <p class="text-sm text-stone-600 mt-2.5 line-clamp-2 leading-relaxed">${item.desc}</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-3 border-t border-cream-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-[11px] text-stone-400 block">Price</span>
+                            <span class="text-xl font-extrabold text-maroon-900">₹${item.price}</span>
+                        </div>
+                        <button onclick="addItemToCart('${item.id}')" class="px-5 py-2.5 rounded-2xl bg-saffron-500 hover:bg-maroon-800 text-white font-bold text-sm shadow-sm hover:shadow transition-all flex items-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-plus text-xs"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render Custom Mithai Box Checkboxes
+        function renderCustomBoxOptions() {
+            const container = document.getElementById('custom-box-options');
+            container.innerHTML = customBoxVarieties.map(variety => {
+                const isSelected = selectedCustomVarieties.includes(variety);
+                return `
+                    <button 
+                        type="button" 
+                        onclick="toggleCustomVariety('${variety}')"
+                        class="p-3 rounded-2xl border text-left transition-all cursor-pointer flex items-center justify-between gap-2 ${
+                            isSelected 
+                            ? 'bg-maroon-800 text-white border-maroon-800 shadow-md' 
+                            : 'bg-white text-stone-700 border-cream-200 hover:border-saffron-500'
+                        }"
+                    >
+                        <span class="text-xs font-bold leading-tight">${variety}</span>
+                        <i class="fa-solid ${isSelected ? 'fa-circle-check text-saffron-400' : 'fa-circle-plus text-stone-300'}"></i>
+                    </button>
+                `;
+            }).join('');
+
+            document.getElementById('custom-box-counter').textContent = `${selectedCustomVarieties.length} / 4`;
+        }
+
+        // Toggle Custom Mithai Selection (Max 4)
+        function toggleCustomVariety(variety) {
+            if (selectedCustomVarieties.includes(variety)) {
+                selectedCustomVarieties = selectedCustomVarieties.filter(v => v !== variety);
+            } else {
+                if (selectedCustomVarieties.length >= 4) {
+                    showToast('Maximum 4 varieties allowed per 1kg custom box.');
+                    return;
+                }
+                selectedCustomVarieties.push(variety);
+            }
+            renderCustomBoxOptions();
+        }
+
+        // Add Custom Assorted Box to Cart
+        function addCustomBoxToCart() {
+            if (selectedCustomVarieties.length < 2) {
+                showToast('Please select at least 2 mithai varieties for your custom box.');
+                return;
+            }
+            const note = document.getElementById('gift-note').value.trim();
+            const customId = 'custom-box-' + Date.now();
+            const label = `Custom 1kg Mithai Box (${selectedCustomVarieties.join(', ')})` + (note ? ` [Note: ${note}]` : '');
+            
+            cart.push({
+                id: customId,
+                name: label,
+                price: 1199,
+                qty: 1
+            });
+
+            updateCartUI();
+            showToast('Custom 1kg Assorted Box added to your order!');
+            toggleCart(true);
+        }
+
+        // Add Standard Item to Cart
+        function addItemToCart(itemId) {
+            const product = catalogItems.find(i => i.id === itemId);
+            if (!product) return;
+
+            const existing = cart.find(c => c.id === itemId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    qty: 1
+                });
+            }
+
+            document.getElementById('order-success-banner').classList.add('hidden');
+            updateCartUI();
+            showToast(`${product.name} added to order!`);
+        }
+
+        // Update Quantity in Cart
+        function updateItemQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        // Set Order Mode (Dine-In, Takeaway, Local Delivery)
+        function setOrderType(type) {
+            orderType = type;
+            document.querySelectorAll('.order-type-btn').forEach(btn => {
+                btn.classList.remove('bg-maroon-800', 'text-white', 'border-maroon-800', 'shadow-sm');
+                btn.classList.add('bg-white', 'text-stone-700', 'border-cream-200');
+            });
+
+            const activeBtn = document.getElementById(`type-${type}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-white', 'text-stone-700', 'border-cream-200');
+                activeBtn.classList.add('bg-maroon-800', 'text-white', 'border-maroon-800', 'shadow-sm');
+            }
+
+            const tableBox = document.getElementById('table-number-box');
+            if (type === 'Dine-In') {
+                tableBox.classList.remove('hidden');
+            } else {
+                tableBox.classList.add('hidden');
+            }
+
+            updateCartUI();
+        }
+
+        // Render Cart Drawer UI & Totals
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const totalItemsCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('nav-cart-count').textContent = totalItemsCount;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 px-4">
+                        <div class="w-16 h-16 rounded-full bg-cream-100 text-saffron-500 flex items-center justify-center mx-auto mb-3 text-2xl">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </div>
+                        <h4 class="font-serif text-lg font-bold text-maroon-900">Your basket is empty</h4>
+                        <p class="text-xs text-stone-500 mt-1">Add fresh desi ghee mithai, chaat, or royal thalis to begin.</p>
+                    </div>
+                `;
+                document.getElementById('cart-subtotal').textContent = '₹0';
+                document.getElementById('cart-tax').textContent = '₹0';
+                document.getElementById('cart-delivery').textContent = '₹0';
+                document.getElementById('cart-total').textContent = '₹0';
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="bg-white p-3.5 rounded-2xl border border-cream-200 shadow-xs flex items-center justify-between gap-3">
+                    <div class="flex-1 min-w-0">
+                        <h5 class="font-bold text-sm text-maroon-900 truncate" title="${item.name}">${item.name}</h5>
+                        <span class="text-xs font-semibold text-stone-500">₹${item.price} each</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-cream-100 px-2 py-1 rounded-xl border border-cream-200">
+                        <button onclick="updateItemQty(${idx}, -1)" class="w-6 h-6 rounded-lg bg-white text-maroon-900 font-bold text-xs hover:bg-maroon-800 hover:text-white transition-colors cursor-pointer">-</button>
+                        <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+                        <button onclick="updateItemQty(${idx}, 1)" class="w-6 h-6 rounded-lg bg-white text-maroon-900 font-bold text-xs hover:bg-maroon-800 hover:text-white transition-colors cursor-pointer">+</button>
+                    </div>
+                    <div class="text-right font-extrabold text-sm text-maroon-900 w-16">
+                        ₹${item.price * item.qty}
+                    </div>
+                </div>
+            `).join('');
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const gst = Math.round(subtotal * 0.05);
+            let deliveryFee = 0;
+
+            if (orderType === 'Local Delivery' && subtotal < 699) {
+                deliveryFee = 40;
+            }
+
+            const grandTotal = subtotal + gst + deliveryFee;
+
+            document.getElementById('cart-subtotal').textContent = `₹${subtotal}`;
+            document.getElementById('cart-tax').textContent = `₹${gst}`;
+            document.getElementById('cart-delivery').textContent = deliveryFee === 0 ? 'FREE' : `₹${deliveryFee}`;
+            document.getElementById('cart-delivery').className = deliveryFee === 0 ? 'font-semibold text-green-700' : 'font-semibold text-stone-700';
+            document.getElementById('cart-total').textContent = `₹${grandTotal}`;
+        }
+
+        // Toggle Cart Drawer Visibility
+        function toggleCart(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const overlay = document.getElementById('cart-drawer-overlay');
+
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('hidden');
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        // Toggle Mobile Navigation Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Build Formatted Order String for WhatsApp or Clipboard
+        function generateOrderText() {
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const gst = Math.round(subtotal * 0.05);
+            const deliveryFee = (orderType === 'Local Delivery' && subtotal < 699) ? 40 : 0;
+            const total = subtotal + gst + deliveryFee;
+
+            let extraInfo = '';
+            if (orderType === 'Dine-In') {
+                const tableVal = document.getElementById('dine-in-table').value.trim();
+                if (tableVal) extraInfo = ` (${tableVal})`;
+            }
+
+            const lines = cart.map(i => `• ${i.name} x${i.qty} = ₹${i.price * i.qty}`).join('\n');
+            return `*New Order — Samriddhi Sweets & Restaurant (Harmu Road, Ranchi)*\nOrder Mode: ${orderType}${extraInfo}\n\n${lines}\n\nSubtotal: ₹${subtotal}\nGST (5%): ₹${gst}\nDelivery/Pack: ${deliveryFee === 0 ? 'FREE' : '₹' + deliveryFee}\n*Grand Total: ₹${total}*`;
+        }
+
+        // Place Simulated Order
+        function placeSimulatedOrder() {
+            if (cart.length === 0) {
+                showToast('Please add items to your basket before placing an order.');
+                return;
+            }
+            const tokenNum = Math.floor(100 + Math.random() * 900);
+            const banner = document.getElementById('order-success-banner');
+            const text = document.getElementById('order-success-text');
+            
+            text.textContent = `Kitchen Token #SSR-${tokenNum} confirmed for ${orderType} at Samriddhi Sweets & Restaurant. Our halwais & chefs are preparing your fresh order!`;
+            banner.classList.remove('hidden');
+            showToast(`Order #SSR-${tokenNum} placed successfully!`);
+        }
+
+        // Send Order via WhatsApp directly to Samriddhi Sweets & Restaurant
+        function sendOrderViaWhatsApp() {
+            if (cart.length === 0) {
+                showToast('Add items to your order first.');
+                return;
+            }
+            const message = encodeURIComponent(generateOrderText());
+            window.open(`https://wa.me/919430797575?text=${message}`, '_blank');
+        }
+
+        // Copy Order Summary using document.execCommand('copy') for iFrame compatibility
+        function copyOrderSummary() {
+            if (cart.length === 0) {
+                showToast('Your order basket is empty.');
+                return;
+            }
+            const textArea = document.createElement('textarea');
+            textArea.value = generateOrderText();
+            document.body.appendChild(textArea);
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Order summary copied to clipboard!');
+            } catch (err) {
+                showToast('Unable to copy summary.');
+            }
+            document.body.removeChild(textArea);
+        }
+
+        // Switch Inquiry Form Mode (Table Reservation vs Bulk Order)
+        let inquiryMode = 'table';
+        function switchInquiryMode(mode) {
+            inquiryMode = mode;
+            const btnTable = document.getElementById('btn-mode-table');
+            const btnBulk = document.getElementById('btn-mode-bulk');
+            const timeWrapper = document.getElementById('field-time-wrapper');
+            const labelGuests = document.getElementById('label-guests-qty');
+            const inputGuests = document.getElementById('inq-guests');
+
+            if (mode === 'table') {
+                btnTable.className = 'flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-maroon-800 text-white shadow cursor-pointer';
+                btnBulk.className = 'flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-stone-700 hover:text-maroon-900 cursor-pointer';
+                timeWrapper.classList.remove('hidden');
+                labelGuests.textContent = 'Number of Guests *';
+                inputGuests.value = '4 Guests';
+                inputGuests.placeholder = 'e.g., 4 Guests';
+            } else {
+                btnBulk.className = 'flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-maroon-800 text-white shadow cursor-pointer';
+                btnTable.className = 'flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-stone-700 hover:text-maroon-900 cursor-pointer';
+                timeWrapper.classList.add('hidden');
+                labelGuests.textContent = 'Approx. Box Quantity *';
+                inputGuests.value = '25 Boxes (1kg)';
+                inputGuests.placeholder = 'e.g., 50 Wedding Boxes';
+            }
+        }
+
+        // Handle Reservation / Bulk Order Form Submission
+        function handleInquirySubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('inq-name').value.trim();
+            const date = document.getElementById('inq-date').value;
+            const guestsOrQty = document.getElementById('inq-guests').value.trim();
+            const time = document.getElementById('inq-time').value;
+
+            const form = document.getElementById('inquiry-form');
+            const confBox = document.getElementById('inquiry-confirmation');
+            const confTitle = document.getElementById('conf-title');
+            const confMessage = document.getElementById('conf-message');
+
+            if (inquiryMode === 'table') {
+                confTitle.textContent = `Table Reserved for ${name}!`;
+                confMessage.textContent = `We look forward to hosting ${guestsOrQty} on ${date} at ${time}. A confirmation SMS has been sent to your number.`;
+            } else {
+                confTitle.textContent = `Bulk Order Inquiry Received, ${name}!`;
+                confMessage.textContent = `Our Festive Gifting Manager has received your request for ${guestsOrQty} required by ${date} and will call you within 30 minutes with tasting & customization options.`;
+            }
+
+            form.classList.add('hidden');
+            confBox.classList.remove('hidden');
+            showToast('Request submitted successfully!');
+        }
+
+        function resetInquiryForm() {
+            document.getElementById('inquiry-form').classList.remove('hidden');
+            document.getElementById('inquiry-confirmation').classList.add('hidden');
+        }
+
+        // Toast Feedback Helper
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastText = document.getElementById('toast-text');
+            toastText.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2800);
+        }
+    </script>
+</body>
+</html>
